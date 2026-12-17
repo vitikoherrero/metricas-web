@@ -1,20 +1,20 @@
 {
   "openalex": {
     "documents": 131,
-    "citations": 3105,
+    "citations": 3107,
     "h_index": 29,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "scholar": {
     "citations": 5299,
     "h_index": 35,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "scopus": {
     "documents": 56,
     "citations": 1491,
     "h_index": 18,
-    "updated": "2026-12-16"
+    "updated": "2026-12-17"
   },
   "wos": {
     "documents": 54,
