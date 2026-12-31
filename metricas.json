@@ -1,9 +1,9 @@
 {
   "openalex": {
     "documents": 131,
-    "citations": 3154,
+    "citations": 3156,
     "h_index": 29,
-    "updated": "2026-12-29"
+    "updated": "2026-12-31"
   },
   "scholar": {
     "citations": 5299,
@@ -12,9 +12,9 @@
   },
   "scopus": {
     "documents": 56,
-    "citations": 1492,
+    "citations": 1493,
     "h_index": 18,
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   "wos": {
     "documents": 54,
